@@ -1,0 +1,26 @@
+{
+  "name": "binance-bybit-p2p-spread-toolkit",
+  "version": "1.0.0",
+  "description": "Open-source deterministic Binance P2P & Bybit P2P net spread calculator, anti-bait orderbook filter, and non-withdrawal API checklist (by PilotBot).",
+  "type": "module",
+  "bin": {
+    "p2p-spread": "./cli.mjs"
+  },
+  "scripts": {
+    "demo": "node cli.mjs --demo",
+    "test": "node --test test/toolkit.test.mjs"
+  },
+  "keywords": [
+    "binance-p2p",
+    "bybit-p2p",
+    "p2p-bot",
+    "p2p-repricer",
+    "p2p-trading",
+    "crypto-arbitrage",
+    "spread-calculator",
+    "pilotbot"
+  ],
+  "author": "PilotBot <official@pilotbot.net>",
+  "homepage": "https://pilotbot.net",
+  "license": "MIT"
+}
