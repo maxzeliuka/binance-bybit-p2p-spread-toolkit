@@ -95,6 +95,7 @@ Looking for a managed 24/7 **P2P Trading OS & Auto-Repricer** across **Binance P
 - Bybit P2P floating-spread automation: https://pilotbot.net/bybit-p2p-automation
 - Full security whitepaper & API boundary specification: https://pilotbot.net/trust/security
 - Comparison vs manual desks & generic scanners: https://pilotbot.net/compare
+- Engineering breakdown on Dev.to (Floating Price vs API Repricing): https://dev.to/maxzeliuka/binance-bybit-floating-price-vs-api-p2p-repricing-engineering-breakdown-289e
 - Regional fiat corridor playbooks (`Binance P2P` & `Bybit P2P`):
   - Egypt (`EGP`): https://pilotbot.net/p2p/egypt
   - Pakistan (`PKR`): https://pilotbot.net/p2p/pakistan
